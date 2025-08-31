@@ -1,0 +1,126 @@
+:root{
+  --primary: #0077b5;
+  --bg: #f4f6f8;
+  --muted: #6b7280;
+  --card-bg: #fff;
+  --gap: 1rem;
+  --radius: 8px;
+}
+*{box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:.75rem 1rem;
+  background:var(--primary);
+  color:white;
+  position:sticky; top:0; z-index:10;
+}
+.nav-left{display:flex;align-items:center;gap:.75rem}
+.logo{font-weight:700}
+.search{padding:.4rem .6rem;border-radius:6px;border:0;min-width:220px}
+.nav-right .btn-link{color:white;padding:.4rem .6rem;border-radius:6px;background:transparent}
+
+/* Mobile menu button */
+.menu-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:36px;height:36px;border-radius:6px;border:0;background:rgba(255,255,255,0.08);color:white;
+}
+
+/* MOBILE NAV */
+.mobile-nav{
+  display:none;
+  background:#fff;
+  border-bottom:1px solid #e6e6e6;
+}
+.mobile-nav.open{display:block}
+.mobile-nav ul{list-style:none;margin:0;padding:.5rem}
+.mobile-nav li{padding:.5rem 0}
+
+/* LAYOUT */
+.layout{
+  padding:1rem;
+  display:grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap:var(--gap);
+  max-width:1200px;margin:1rem auto;
+}
+
+/* Small helper layouts */
+.layout-small{display:grid;gap:var(--gap)}
+.profile-layout{max-width:900px;margin:1rem auto;padding:0 1rem}
+
+/* SIDEBARS */
+.left-sidebar nav ul{list-style:none;padding:0;margin:0}
+.left-sidebar li{padding:.4rem 0}
+.right-sidebar .card{position:sticky;top:88px}
+
+/* CARD */
+.card{background:var(--card-bg);border-radius:var(--radius);padding:1rem;box-shadow:0 1px 3px rgba(0,0,0,0.05);border:1px solid #e9eef3}
+.create-post textarea{width:100%;border:1px solid #e6e6e6;padding:.6rem;border-radius:6px;resize:vertical}
+.create-actions{display:flex;justify-content:flex-end;margin-top:.5rem}
+
+/* POST */
+.post{margin-top:1rem}
+.post-header{display:flex;gap:.75rem;align-items:center}
+.avatar{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#dbeafe;color:#0b5cff;font-weight:700}
+.avatar.big{width:96px;height:96px;font-size:28px}
+.meta .muted{color:var(--muted);font-size:.9rem;margin-top:4px}
+.post-body{margin:.75rem 0;color:#111827}
+.post-actions{display:flex;gap:.5rem;border-top:1px solid #f1f5f9;padding-top:.5rem}
+.like-btn{background:transparent;border:0;padding:.35rem .6rem;border-radius:6px;cursor:pointer}
+.like-btn.liked{color:var(--primary);font-weight:700}
+.muted{color:var(--muted);font-size:.9rem}
+
+/* PROFILE */
+.profile-header{padding:0; overflow:visible}
+.profile-header .cover{height:120px;background:linear-gradient(90deg,#e6f0fb,#fff)}
+.profile-meta{display:flex;gap:1rem;padding:1rem;align-items:center}
+
+/* AUTH PAGE */
+.auth-page{display:flex;justify-content:center;padding:2rem}
+.auth-card{max-width:420px;width:100%}
+.auth-card label{display:block;margin-bottom:.75rem}
+.auth-card input{width:100%;padding:.5rem;border:1px solid #e6e6e6;border-radius:6px;margin-top:.25rem}
+
+/* TAGS */
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{background:#eef2ff;padding:.25rem .5rem;border-radius:999px;font-size:.9rem;color:#274060}
+
+/* BUTTONS */
+.btn{background:var(--primary);color:white;border:0;padding:.5rem .8rem;border-radius:6px;cursor:pointer}
+.btn.outline{background:white;border:1px solid #d1d5db;color:#111}
+
+/* RESPONSIVE: mobile-first */
+@media (max-width:767px){
+  .layout{grid-template-columns:1fr;padding:1rem}
+  .left-sidebar,.right-sidebar{display:none}
+  .search{min-width:120px}
+  .mobile-nav{display:none}
+  .mobile-nav.open{display:block}
+}
+
+/* Tablet */
+@media (min-width:768px) and (max-width:1199px){
+  .layout{grid-template-columns:1fr 2fr}
+  .right-sidebar{display:none}
+}
+
+/* Desktop */
+@media (min-width:1200px){
+  .layout{grid-template-columns:1fr 2fr 1fr}
+  .mobile-nav{display:none}
+}

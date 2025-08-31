@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LinkedIn Clone — Profile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <button id="menu-btn" class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="logo">LinkedIn Clone</div>
+    </div>
+    <div class="nav-center"></div>
+    <div class="nav-right">
+      <a href="auth.html" class="btn-link">Login</a>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-hidden="true">
+    <ul>
+      <li><a href="index.html">Feed</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="auth.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <main class="profile-layout">
+    <section class="profile-header card">
+      <div class="cover"></div>
+      <div class="profile-meta">
+        <div class="avatar big">J</div>
+        <div>
+          <h2>Jane Doe</h2>
+          <p class="muted">Software Engineer · Bangalore</p>
+          <div class="actions">
+            <button class="btn">Connect</button>
+            <button class="btn outline">Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile-details layout-small">
+      <div class="card">
+        <h3>About</h3>
+        <p>Passionate about building fast and accessible web apps.</p>
+      </div>
+
+      <div class="card">
+        <h3>Skills</h3>
+        <div class="tags">
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">CSS</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Recent posts</h3>
+        <article class="post">
+          <p>Excited to share my new project on web performance!</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
