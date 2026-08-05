@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LinkedIn Clone — Feed</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <button id="menu-btn" class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <div class="logo">LinkedIn Clone</div>
+    </div>
+
+    <div class="nav-center">
+      <input class="search" type="search" placeholder="Search" aria-label="Search" />
+    </div>
+
+    <div class="nav-right">
+      <a href="auth.html" class="btn-link">Login</a>
+    </div>
+  </header>
+
+  <!-- Mobile menu (hidden on desktop) -->
+  <nav id="mobile-nav" class="mobile-nav" aria-hidden="true">
+    <ul>
+      <li><a href="index.html">Feed</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="auth.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <main class="layout">
+    <aside class="left-sidebar">
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">My Network</a></li>
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Messaging</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <section class="main-feed">
+      <div class="card create-post">
+        <form id="create-post-form">
+          <textarea id="post-text" rows="3" placeholder="Share an update..." maxlength="500"></textarea>
+          <div class="create-actions">
+            <button type="submit" class="btn">Post</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="posts-container">
+        <!-- Sample post 1 -->
+        <article class="card post" data-id="1">
+          <div class="post-header">
+            <div class="avatar">J</div>
+            <div class="meta">
+              <strong>Jane Doe</strong>
+              <div class="muted">Software Engineer · 2h</div>
+            </div>
+          </div>
+          <p class="post-body">Excited to share my new project on web performance!</p>
+          <div class="post-actions">
+            <button class="like-btn" aria-pressed="false"><span class="like-count">3</span> Like</button>
+            <button class="comment-btn">Comment</button>
+            <button class="share-btn">Share</button>
+          </div>
+        </article>
+
+        <!-- Sample post 2 -->
+        <article class="card post" data-id="2">
+          <div class="post-header">
+            <div class="avatar">J</div>
+            <div class="meta">
+              <strong>John Smith</strong>
+              <div class="muted">Product Manager · 6h</div>
+            </div>
+          </div>
+          <p class="post-body">Hiring frontend engineers — DM me if interested!</p>
+          <div class="post-actions">
+            <button class="like-btn" aria-pressed="false"><span class="like-count">5</span> Like</button>
+            <button class="comment-btn">Comment</button>
+            <button class="share-btn">Share</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="right-sidebar">
+      <div class="card suggestions">
+        <h4>People you may know</h4>
+        <ul>
+          <li><a href="profile.html">Priya R.</a></li>
+          <li><a href="profile.html">Rahul K.</a></li>
+          <li><a href="profile.html">Aisha S.</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

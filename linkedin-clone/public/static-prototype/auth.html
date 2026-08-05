@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LinkedIn Clone — Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo">LinkedIn Clone</div>
+    </div>
+    <div class="nav-center"></div>
+    <div class="nav-right"><a href="index.html" class="btn-link">Home</a></div>
+  </header>
+
+  <main class="auth-page">
+    <div class="card auth-card">
+      <h2>Sign in</h2>
+      <form id="auth-form" novalidate>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" placeholder="Min 6 characters" required />
+        </label>
+
+        <div style="text-align:right;">
+          <button type="submit" class="btn">Login</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
